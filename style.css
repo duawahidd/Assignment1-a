@@ -2,103 +2,101 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial,sans-serif;
+    font-family:Arial, sans-serif;
 }
 
 body{
-    background:#f8fafc;
+    backgroun:white;
 }
 
 /* Navbar */
 
 nav{
-    height:60px;
-    background:white;
     display:flex;
-    justify-content:space-around;
+    justify-content:space-between;
     align-items:center;
-    border-bottom:1px solid #eee;
+    padding:15px 50px;
+    background:white;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
 }
 
 .logo{
-    font-size:24px;
-    color:#555;
+    font-size:32px;
+    font-weight:bold;
+    color:#f4b400;
 }
 
-nav ul{
+ul{
     display:flex;
     list-style:none;
-    gap:18px;
-    font-size:13px;
 }
 
-nav button{
-    background:#2487ce;
+ul li{
+    margin:0 15px;
+    color:#666;
+    cursor:pointer;
+}
+
+.active{
+    background:#2ecc71;
     color:white;
-    border:none;
-    padding:8px 16px;
-    border-radius:4px;
+    padding:8px 18px;
+    border-radius:5px;
+}
+
+.icons i{
+    margin-left:15px;
+    color:#f4b400;
+    font-size:18px;
+    background:#fff;
+    padding:10px;
+    border-radius:50%;
+    box-shadow:0 0 5px rgba(0,0,0,0.1);
 }
 
 /* Hero Section */
 
 .hero{
-    text-align:center;
-    padding:60px 20px 30px;
-}
-
-.hero h1{
-    font-size:42px;
-    color:#124265;
-    line-height:52px;
-}
-
-.hero p{
-    margin-top:15px;
-    color:#666;
-    font-size:16px;
-}
-
-.hero button{
-    margin-top:25px;
-    background:#2487ce;
-    color:white;
-    border:none;
-    padding:12px 28px;
-    border-radius:4px;
-}
-
-/* Cards */
-
-.cards{
-    width:90%;
-    margin:40px auto;
     display:flex;
-    justify-content:center;
-    gap:18px;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+    min-height:80vh;
 }
 
-.card{
-    width:220px;
-    background:white;
-    padding:22px 18px;
-    box-shadow:0 0 8px rgba(0,0,0,0.08);
+.text{
+    width:45%;
 }
 
-.card i{
-    font-size:28px;
-    color:#2487ce;
+.text h3{
+    color:#2ecc71;
+    font-size:35px;
     margin-bottom:15px;
 }
 
-.card h3{
-    font-size:18px;
-    color:#124265;
-    margin-bottom:10px;
+.text h1{
+    color:#f4b400;
+    font-size:75px;
+    margin-bottom:20px;
 }
 
-.card p{
-    font-size:13px;
-    color:#777;
-    line-height:20px;
+.text p{
+    color:#666;
+    font-size:24px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+button{
+    background:#f4b400;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.image img{
+    width:450px;
 }
