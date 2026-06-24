@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8fafc;
+}
+
+/* Navbar */
+
+nav{
+    height:60px;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    border-bottom:1px solid #eee;
+}
+
+.logo{
+    font-size:24px;
+    color:#555;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:18px;
+    font-size:13px;
+}
+
+nav button{
+    background:#2487ce;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:4px;
+}
+
+/* Hero Section */
+
+.hero{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+.hero h1{
+    font-size:42px;
+    color:#124265;
+    line-height:52px;
+}
+
+.hero p{
+    margin-top:15px;
+    color:#666;
+    font-size:16px;
+}
+
+.hero button{
+    margin-top:25px;
+    background:#2487ce;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    border-radius:4px;
+}
+
+/* Cards */
+
+.cards{
+    width:90%;
+    margin:40px auto;
+    display:flex;
+    justify-content:center;
+    gap:18px;
+}
+
+.card{
+    width:220px;
+    background:white;
+    padding:22px 18px;
+    box-shadow:0 0 8px rgba(0,0,0,0.08);
+}
+
+.card i{
+    font-size:28px;
+    color:#2487ce;
+    margin-bottom:15px;
+}
+
+.card h3{
+    font-size:18px;
+    color:#124265;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:13px;
+    color:#777;
+    line-height:20px;
+}
